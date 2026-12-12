@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #0B2A5B; --brand-fg: #ffffff; --accent: #E8A317;
+  --background: 0 0% 100%; --foreground: 222 47% 11%; --card: 0 0% 100%;
+  --muted: 210 30% 96%; --muted-foreground: 215 16% 42%; --border: 214 25% 88%;
+}
+.dark {
+  --background: 222 40% 8%; --foreground: 210 30% 96%; --card: 222 35% 11%;
+  --muted: 222 25% 17%; --muted-foreground: 215 20% 68%; --border: 222 20% 22%;
+}
+.dark .text-brand { color: #9cc0ff; }
+body { @apply bg-background text-foreground antialiased; }
+h1, h2, h3 { @apply font-serif; }
+.prose-academic { @apply prose max-w-none dark:prose-invert prose-headings:font-serif prose-headings:text-brand prose-a:text-brand; }
+.hero-pattern {
+  background-image: radial-gradient(circle at 20% 20%, rgba(232,163,23,.18), transparent 40%),
+    radial-gradient(circle at 85% 30%, rgba(255,255,255,.10), transparent 35%),
+    linear-gradient(135deg, var(--brand) 0%, #06193a 100%);
+}
